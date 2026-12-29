@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🌌 NASA Space Apps Navigator (NASA Uzay Uygulamaları Gezgini)
 
 ![NASA Space Apps Navigator Banner](./assets/banner.png)
